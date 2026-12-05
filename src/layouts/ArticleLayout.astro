@@ -67,7 +67,7 @@ const articleJsonLd = {
         </p>
       </>
     )}
-    {primary && (
+    {primary && !article.data.suppressTopCta && (
       <CTA
         product={primary}
         article={article.slug}

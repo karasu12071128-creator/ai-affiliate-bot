@@ -26,6 +26,7 @@ const articles = defineCollection({
     // label, and rel attribute knows about it.
     products: z.array(z.enum(productKeys)).default([]),
     primaryProduct: z.enum(productKeys).optional()
+    ,suppressTopCta: z.boolean().default(false)
   })
 });
 

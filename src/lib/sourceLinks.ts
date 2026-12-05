@@ -39,6 +39,12 @@ export type SourceLink = {
 
 export const sourceLinks: SourceLink[] = [
   {
+    url: "https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech",
+    product: "elevenlabs",
+    title: "Text to Speech (product guide)",
+    readOn: "2026-12-05"
+  },
+  {
     url: "https://elevenlabs.io/pricing",
     product: "elevenlabs",
     title: "ElevenLabs pricing",

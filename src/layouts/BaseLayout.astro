@@ -47,6 +47,8 @@ const publisherJsonLd = {
     <meta property="og:site_name" content={site.name} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script defer src="/analytics.js"></script>
+    <!-- Cloudflare Web Analytics (site token issued 2026-12-08; Pages auto-injection did not deliver the beacon, so it is installed manually) -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e3e6e8db786b4a6b8254dccdb46750b6"}'></script>
     <script type="application/ld+json" set:html={JSON.stringify(publisherJsonLd)} />
   </head>
   <body>

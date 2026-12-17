@@ -5,7 +5,8 @@ export type ProductKey =
   | "hubspot"
   | "elevenlabs"
   | "vidiq"
-  | "aistudios";
+  | "aistudios"
+  | "fliki";
 
 /**
  * `status` is the state of the *program*. `affiliateUrl` is what the site can
@@ -93,6 +94,14 @@ export const affiliateTargets: Record<ProductKey, AffiliateTarget> = {
     affiliateUrl: null,
     trackingId: null,
     status: "pending_review"
+  },
+  fliki: {
+    product: "Fliki",
+    officialUrl: "https://fliki.ai/",
+    // Referral link from the owner's Fliki affiliate registration, 2026-12-02.
+    affiliateUrl: "https://fliki.ai?via=sho",
+    trackingId: "sho",
+    status: "approved"
   }
 };
 

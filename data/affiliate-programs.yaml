@@ -105,3 +105,16 @@ programs:
     evidence_checked_date: "2026-09-10"
     evidence_urls:
       - "https://www.aistudios.com/"
+  - product: "Fliki"
+    affiliate_program_url: "https://fliki.ai/"
+    commission: "30% recurring (lifetime) per the registration confirmation recorded 2026-12-02. VERIFY_BEFORE_PUBLISH"
+    commission_duration: "Lifetime per registration record. VERIFY_BEFORE_PUBLISH"
+    cookie_period: "VERIFY_BEFORE_PUBLISH"
+    current_pricing: "VERIFY_BEFORE_PUBLISH"
+    approval_status: "approved"
+    affiliate_link: "https://fliki.ai?via=sho"
+    tracking_id: "sho"
+    status_note: "Registered 2026-12-02. Payout via Wise per registration record. Use this URL only through the central affiliate link registry."
+    evidence_checked_date: "2026-12-02"
+    evidence_urls:
+      - "https://fliki.ai/"
